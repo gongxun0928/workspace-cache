@@ -1,0 +1,18 @@
+[package]
+name = "open-cas"
+description = "Local content-addressed snapshots, deduplication and verified restore"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+anyhow.workspace = true
+bincode.workspace = true
+blake3.workspace = true
+clap.workspace = true
+rayon.workspace = true
+rustix.workspace = true
+serde.workspace = true
+tempfile.workspace = true
+zstd.workspace = true
