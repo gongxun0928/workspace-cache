@@ -1,4 +1,4 @@
-# CacheGrove
+# Workspace Cache
 
 面向本地开发工作区的内容寻址存储。用 `open-cas` 保存、校验和恢复目录快照，用 `cargo-cas` 在同一 Git 仓库的多个 worktree 之间复用 Rust 构建产物。两者可独立安装，无需挂载文件系统或运行存储服务。
 
